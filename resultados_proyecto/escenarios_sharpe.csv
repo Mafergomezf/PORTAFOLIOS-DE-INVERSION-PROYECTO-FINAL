@@ -1,9 +1,0 @@
-Estrategia,Base,Expansión prolongada,Desaceleración profunda,Defensivo
-Max Sharpe | 6/6 | Clase,0.36874999999999997,0.28750000000000003,0.38125,0.36250000000000004
-Max Sharpe | 6/6 | Core-Satellite,0.575,0.675,0.575,0.625
-Min Varianza | 6/6 | Clase,0.29375,0.3625,0.25625,0.22499999999999998
-Min Varianza | 6/6 | Core-Satellite,0.71875,0.6875,0.73125,0.7375
-Omega | 6/6 | Clase,0.2875,0.275,0.3625,0.48750000000000004
-Omega | 6/6 | Core-Satellite,0.9249999999999999,0.9500000000000001,0.875,0.8
-Semivarianza Target | 6/6 | Clase,0.525,0.475,0.525,0.5
-Semivarianza Target | 6/6 | Core-Satellite,0.80625,0.7875000000000001,0.79375,0.7625
